@@ -118,16 +118,6 @@ Cuando no estoy programando, compito como **jugador internacional de bádminton*
 
 ---
 
-## 📊 GitHub en números
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Iacob04&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iacob04&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes principales" />
-
-<img src="https://streak-stats.demolab.com?user=Iacob04&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
-
-<br/><br/>
 
 <!-- Requiere la GitHub Action de .github/workflows/snake.yml (ver instrucciones) -->
 <picture>
